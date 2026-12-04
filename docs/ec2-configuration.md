@@ -8,7 +8,7 @@
 | --- | --- |
 | Name and placement | `car-calling-app` in `car-calling-public`, primary Region `us-east-1`, candidate AZ `us-east-1a` |
 | AMI | Official Amazon Linux 2023, x86_64. Record the AMI ID in the selected Region when launching. |
-| Instance type | `t3.small` (2 vCPUs, 2 GiB RAM), subject to lab availability and pricing. Use standard CPU credits if permitted and measure headroom during build and demo. |
+| Instance type | `t3.medium` (2 vCPUs, 2 GiB RAM), subject to lab availability and pricing. Use standard CPU credits if permitted and measure headroom during build and demo. |
 | Public IPv4 | Assign at launch for the demo. Record the current address after each stop/start. Review the IPv4 charge in the project cost estimate. |
 | Root storage | Proposed encrypted 16 GiB `gp3` for the OS, images and logs |
 | Data storage | Proposed encrypted 8 GiB `gp3` in the same AZ. Mount at `/srv/car-calling/data` and bind `/srv/car-calling/data/mongodb` into the database at `/data/db`. |
