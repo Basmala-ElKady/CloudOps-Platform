@@ -31,25 +31,21 @@
 
 <div align="center">
 
-### See Car Calling in action
+<h2>🎬 Project Demonstration</h2>
 
-<a href="https://github.com/AmrKhaledShawky/CarCalling_CloudOpsVersion/blob/main/screen%20shots/Cloud%20Demo%20Final.mp4">
-  <img src="./Car-Calling/frontend/src/assets/landing/hero.png" width="550" alt="Click to watch the Car Calling cloud demonstration"/>
+<a href="https://github.com/Basmala-ElKady/CloudOps-Platform/blob/main/screen%20shots/Cloud%20Demo%20Final.mp4">
+  <img src="./Car-Calling/frontend/src/assets/landing/hero.png" width="550" alt="Watch Car Calling Demo"/>
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/AmrKhaledShawky/CarCalling_CloudOpsVersion/blob/main/screen%20shots/Cloud%20Demo%20Final.mp4">
-  <img src="https://img.shields.io/badge/▶%20WATCH%20FULL%20DEMO-E53935?style=for-the-badge&logo=youtube&logoColor=white" height="46" alt="Watch full demonstration"/>
+<a href="https://github.com/Basmala-ElKady/CloudOps-Platform/blob/main/screen%20shots/Cloud%20Demo%20Final.mp4">
+  <img src="https://img.shields.io/badge/▶%20WATCH%20FULL%20DEMO-E53935?style=for-the-badge&logo=youtube&logoColor=white" height="46"/>
 </a>
 
-<a href="https://github.com/AmrKhaledShawky/CarCalling_CloudOpsVersion/raw/refs/heads/main/screen%20shots/Cloud%20Demo%20Final.mp4">
-  <img src="https://img.shields.io/badge/Download%20Video-0969DA?style=for-the-badge&logo=github&logoColor=white" height="46" alt="Download demonstration"/>
+<a href="https://github.com/Basmala-ElKady/CloudOps-Platform/raw/refs/heads/main/screen%20shots/Cloud%20Demo%20Final.mp4">
+  <img src="https://img.shields.io/badge/Download%20Video-0969DA?style=for-the-badge&logo=github&logoColor=white" height="46"/>
 </a>
-
-<br/><br/>
-
-*Click the image or the button above to open the recorded demonstration.*
 
 </div>
 
@@ -607,7 +603,7 @@ CarCalling_CloudOpsVersion/
 | 🛠️ [Infrastructure Automation](./Car-Calling/cloud/aws/infra.sh) | AWS CLI operations |
 | 🚀 [Deployment Script](./Car-Calling/cloud/aws/deploy.sh) | Application release automation |
 | 📸 [Cloud Evidence](./screen%20shots/) | AWS implementation screenshots |
-| 🎬 [Final Demonstration](./screen%20shots/Cloud%20Demo%20Final.mp4) | Recorded project walkthrough |
+| 🎬 [Final Demonstration](https://github.com/Basmala-ElKady/CloudOps-Platform/blob/main/screen%20shots/Cloud%20Demo%20Final.mp4) | Recorded project walkthrough |
 
 ---
 
@@ -644,7 +640,7 @@ The infrastructure was designed for an educational AWS environment with a limite
 
 Built with React, Node.js, MongoDB, Docker and AWS.
 
-[![Watch Demo](https://img.shields.io/badge/Watch%20Our%20Demo-E53935?style=for-the-badge&logo=youtube&logoColor=white)](./screen%20shots/Cloud%20Demo%20Final.mp4)
+[![Watch Demo](https://img.shields.io/badge/Watch%20Our%20Demo-E53935?style=for-the-badge&logo=youtube&logoColor=white)](https://github.com/Basmala-ElKady/CloudOps-Platform/blob/main/screen%20shots/Cloud%20Demo%20Final.mp4)
 [![Documentation](https://img.shields.io/badge/Read%20Documentation-0969DA?style=for-the-badge&logo=readthedocs&logoColor=white)](./Car-Calling/docs/)
 
 <br/>
